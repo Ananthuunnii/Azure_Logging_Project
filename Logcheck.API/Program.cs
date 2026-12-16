@@ -20,4 +20,8 @@ app.UseHttpsRedirection();
 
 app.MapControllers();
 
+app.Logger.LogInformation("the application started____________");
+app.Logger.LogWarning("THe warning message of Test");
+app.Logger.LogError("something get error while login");
+
 app.Run();
