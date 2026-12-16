@@ -10,6 +10,8 @@ builder.Services.AddScoped<IUserService, UserService>();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
+
+builder.Logging.AddAzureWebAppDiagnostics();
 builder.Services.AddControllers();
 var app = builder.Build();
 
