@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Logcheck.API/Logcheck.API.csproj" />
+  <Project Path="Logcheck.Application/Logcheck.Application.csproj" />
+  <Project Path="Logcheck.Domains/Logcheck.Domains.csproj" />
+  <Project Path="Logcheck.Infrastructure/Logcheck.Infrastructure.csproj" />
+</Solution>
